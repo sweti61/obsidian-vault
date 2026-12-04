@@ -20,7 +20,7 @@ tags:
 
 Nach der Bearbeitung des Moduls kann ich:
 
-- [ ] Die Entstehung der GfK und ihre Verbindung zur humanistischen Psychologie erläutern.
+- [x] Die Entstehung der GfK und ihre Verbindung zur humanistischen Psychologie erläutern.
 - [ ] Das Menschenbild Rosenbergs und die Rolle menschlicher Bedürfnisse erklären.
 - [ ] Eigenverantwortung von Schuldzuweisung und Verantwortungsverschiebung unterscheiden.
 - [ ] GfK als Haltung von ihrer sprachlichen Umsetzung unterscheiden.
@@ -30,7 +30,7 @@ Nach der Bearbeitung des Moduls kann ich:
 
 ## 2. Entstehung und theoretische Grundlagen
 
-Marshall B. Rosenberg (1934–2015) entwickelte die Gewaltfreie Kommunikation (GfK; Nonviolent Communication, NVC) im Umfeld der humanistischen Psychologie. Seine Arbeit verband psychologische Erkenntnisse mit praktischer Konfliktvermittlung und dem Anliegen, gewaltförmige Beziehungen zu verändern. Die GfK ist deshalb sowohl ein Modell zwischenmenschlicher Kommunikation als auch ein Ansatz zur Gestaltung von Beziehungen.
+Marshall B. Rosenberg (1934–2015) entwickelte die Gewaltfreie Kommunikation (GfK; Nonviolent Communication, NVC) im Umfeld der humanistischen Psychologie. ==Seine Arbeit verband psychologische Erkenntnisse mit praktischer Konfliktvermittlung und dem Anliegen, gewaltförmige Beziehungen zu verändern.== Die GfK ist deshalb sowohl ein Modell zwischenmenschlicher Kommunikation als auch ein Ansatz zur Gestaltung von Beziehungen.
 
 ### 2.1 Humanistische Psychologie und Carl Rogers
 
