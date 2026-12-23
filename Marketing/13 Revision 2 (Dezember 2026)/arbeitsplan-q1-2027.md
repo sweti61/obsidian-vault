@@ -26,14 +26,14 @@ Aufwand (Schätzung): klein = unter einer Stunde, mittel = etwa ein halber Tag, 
 
 ## Schritt 0: Rest Dezember 2026 (bis 31.12.)
 
-| Nr. | Aufgabe | Ergebnis | Aufwand | Quelle |
-|---|---|---|---|---|
-| 0.1 | Revision abschließen: Änderungsliste in die Notion-Seiten unter "Marketing" übertragen | Notion auf Stand Dezember | mittel | Änderungsliste A |
-| 0.2 | Vormerkliste als Vorgänge und Ideen im RMCH anlegen, mit vollständigem Kontext aus dem Register | RMCH-Einträge B1 bis B15, C1 bis C4 ergänzt | mittel | Änderungsliste B, C |
-| 0.3 | Website-Hinweis "keine Trennungs- oder Scheidungsmediation" auf mediator.sweti.de entfernen oder anpassen | kein Widerspruch zur neuen Positionierung | klein | P2, C1 |
-| 0.4 | Vorlage für Antworten auf Organisationsanfragen anlegen (Phasenplan, Preisrahmen auf Anfrage, Orientierungsgespräch als Auftragsklärung; Muster: Antwort an Fall 2026-06) | Vergleichsanfragen mit wenig Aufwand beantwortbar | klein | B2, B14 |
-| 0.5 | GBP: Leistung für Organisationen unter "Schlichtungsservice" ergänzen (Arbeitstitel: Konfliktklärung im Team und zwischen Führungskräften) | Organisationen in der Nähe sehen ein Angebot | klein | B9, B13 |
-| 0.6 | GBP: Leistung "Trennung nach langer Partnerschaft" ergänzen | Tür Trennung in Maps sichtbar | klein | P2 |
+| Nr. | Aufgabe                                                                                                                                                                   | Ergebnis                                          | Aufwand | Quelle              |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | ------- | ------------------- |
+| 0.1 | Revision abschließen: Änderungsliste in die Notion-Seiten unter "Marketing" übertragen                                                                                    | Notion auf Stand Dezember                         | mittel  | Änderungsliste A    |
+| 0.2 | Vormerkliste als Vorgänge und Ideen im RMCH anlegen, mit vollständigem Kontext aus dem Register                                                                           | RMCH-Einträge B1 bis B15, C1 bis C4 ergänzt       | mittel  | Änderungsliste B, C |
+| 0.3 | Website-Hinweis "keine Trennungs- oder Scheidungsmediation" auf mediator.sweti.de entfernen oder anpassen                                                                 | kein Widerspruch zur neuen Positionierung         | klein   | P2, C1              |
+| 0.4 | Vorlage für Antworten auf Organisationsanfragen anlegen (Phasenplan, Preisrahmen auf Anfrage, Orientierungsgespräch als Auftragsklärung; Muster: Antwort an Fall 2026-06) | Vergleichsanfragen mit wenig Aufwand beantwortbar | klein   | B2, B14             |
+| 0.5 | GBP: Leistung für Organisationen unter "Schlichtungsservice" ergänzen (Arbeitstitel: Konfliktklärung im Team und zwischen Führungskräften)                                | Organisationen in der Nähe sehen ein Angebot      | klein   | B9, B13             |
+| 0.6 | GBP: Leistung "Trennung nach langer Partnerschaft" ergänzen                                                                                                               | Tür Trennung in Maps sichtbar                     | klein   | P2                  |
 
 ## Januar 2027
 
