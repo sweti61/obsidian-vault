@@ -25,23 +25,23 @@ Letztes Ergebnis der Dezember-Revision 2026. Alle 15 Vorhaben sind im RMCH als C
 
 ## Plan
 
-| Nr. | Termin | Titel | Leitformat | Serie | CV im RMCH |
-|---|---|---|---|---|---|
-| 1 | Di 05.01. | Drei Sätze, die ein schwieriges Gespräch öffnen | LinkedIn | | https://app.notion.com/p/436e8fa33529815a8233e5ded3ebeac1 |
-| 2 | Di 12.01. | Szene aus der Verwaltung 1: der Zuständigkeitsstreit | LinkedIn | Szenen aus 35 Jahren Verwaltung | https://app.notion.com/p/436e8fa335298183b5c5c0fcf090f5cf |
-| 3 | Mitte Januar, Spoiler Di 19.01. | Wenn die Eltern plötzlich Hilfe brauchen: Rollenumkehr verstehen | Blog | Phänomene verstehen | https://app.notion.com/p/436e8fa3352981bfb6e1e204a56a60ea |
-| 4 | Di 26.01. | Wenn eine Seite schweigt | LinkedIn | | https://app.notion.com/p/436e8fa3352981b69eddd618567a6afa |
-| 5 | Ende Januar, Spoiler Di 02.02. | Wenn nach langer Partnerschaft etwas zu Ende geht | Blog | Phänomene verstehen | https://app.notion.com/p/436e8fa33529815e8842e5e40a4a2d09 |
-| 6 | Di 09.02. | Szene aus der Verwaltung 2: der Leitungswechsel | LinkedIn | Szenen aus 35 Jahren Verwaltung | https://app.notion.com/p/436e8fa3352981b7a0daf2a72bc8ff36 |
-| 7 | Mitte Februar, Spoiler Di 16.02. | Allparteilich ist nicht neutral | Blog (Fachartikel) | | https://app.notion.com/p/436e8fa33529812d99d8e7f799a51923 |
-| 8 | Di 23.02. | Was ich gerade verlerne: das Steuern | LinkedIn | | https://app.notion.com/p/436e8fa335298157b872cacec6c3bf45 |
-| 9 | Ende Februar, Spoiler Do 25.02. | Pflege aus der Distanz (bestehender CV) | Blog | Pflegekonflikte unter Geschwistern | https://app.notion.com/p/3d6e8fa3352981d99be8f688311ed6de |
-| 10 | Di 02.03. | Vier Fragen, bevor Sie eine Mediation im Team beauftragen | LinkedIn | | https://app.notion.com/p/436e8fa335298145b801c4ed125199eb |
-| 11 | Di 09.03. | Szene aus der Verwaltung 3: nach der Reorganisation | LinkedIn | Szenen aus 35 Jahren Verwaltung | https://app.notion.com/p/436e8fa335298182bb6bc6e4efc95466 |
-| 12 | Mitte März, Spoiler Di 16.03. | Warum Lärmkonflikte selten nur eine Frage der Lautstärke sind (bestehender CV) | Blog | | https://app.notion.com/p/3d6e8fa335298137979dd8cc16607deb |
-| 13 | Di 23.03. | Wer hat eigentlich den Auftrag? | LinkedIn | | https://app.notion.com/p/436e8fa3352981cd9afdc5ea672cdb3a |
-| 14 | Ende März, Spoiler Di 30.03. | Wenn das Elternhaus verkauft werden soll | Blog | Phänomene verstehen | https://app.notion.com/p/436e8fa3352981ecadbfeda4401f6bb1 |
-| 15 | März/April | Wenn in der Familie über Pflege gestritten wird (Stadtteilzeitung) | Druck | | https://app.notion.com/p/436e8fa3352981d584b8e515930076ce |
+| Nr. | Termin                           | Titel                                                                          | Leitformat         | Serie                              | CV im RMCH                                                |
+| --- | -------------------------------- | ------------------------------------------------------------------------------ | ------------------ | ---------------------------------- | --------------------------------------------------------- |
+| 1   | Di 05.01.                        | Drei Sätze, die ein schwieriges Gespräch öffnen                                | LinkedIn           |                                    | https://app.notion.com/p/436e8fa33529815a8233e5ded3ebeac1 |
+| 2   | Di 12.01.                        | Szene aus der Verwaltung 1: der Zuständigkeitsstreit                           | LinkedIn           | Szenen aus 35 Jahren Verwaltung    | https://app.notion.com/p/436e8fa335298183b5c5c0fcf090f5cf |
+| 3   | Mitte Januar, Spoiler Di 19.01.  | Wenn die Eltern plötzlich Hilfe brauchen: Rollenumkehr verstehen               | Blog               | Phänomene verstehen                | https://app.notion.com/p/436e8fa3352981bfb6e1e204a56a60ea |
+| 4   | Di 26.01.                        | Wenn eine Seite schweigt                                                       | LinkedIn           |                                    | https://app.notion.com/p/436e8fa3352981b69eddd618567a6afa |
+| 5   | Ende Januar, Spoiler Di 02.02.   | Wenn nach langer Partnerschaft etwas zu Ende geht                              | Blog               | Phänomene verstehen                | https://app.notion.com/p/436e8fa33529815e8842e5e40a4a2d09 |
+| 6   | Di 09.02.                        | Szene aus der Verwaltung 2: der Leitungswechsel                                | LinkedIn           | Szenen aus 35 Jahren Verwaltung    | https://app.notion.com/p/436e8fa3352981b7a0daf2a72bc8ff36 |
+| 7   | Mitte Februar, Spoiler Di 16.02. | Allparteilich ist nicht neutral                                                | Blog (Fachartikel) |                                    | https://app.notion.com/p/436e8fa33529812d99d8e7f799a51923 |
+| 8   | Di 23.02.                        | Was ich gerade verlerne: das Steuern                                           | LinkedIn           |                                    | https://app.notion.com/p/436e8fa335298157b872cacec6c3bf45 |
+| 9   | Ende Februar, Spoiler Do 25.02.  | Pflege aus der Distanz (bestehender CV)                                        | Blog               | Pflegekonflikte unter Geschwistern | https://app.notion.com/p/3d6e8fa3352981d99be8f688311ed6de |
+| 10  | Di 02.03.                        | Vier Fragen, bevor Sie eine Mediation im Team beauftragen                      | LinkedIn           |                                    | https://app.notion.com/p/436e8fa335298145b801c4ed125199eb |
+| 11  | Di 09.03.                        | Szene aus der Verwaltung 3: nach der Reorganisation                            | LinkedIn           | Szenen aus 35 Jahren Verwaltung    | https://app.notion.com/p/436e8fa335298182bb6bc6e4efc95466 |
+| 12  | Mitte März, Spoiler Di 16.03.    | Warum Lärmkonflikte selten nur eine Frage der Lautstärke sind (bestehender CV) | Blog               |                                    | https://app.notion.com/p/3d6e8fa335298137979dd8cc16607deb |
+| 13  | Di 23.03.                        | Wer hat eigentlich den Auftrag?                                                | LinkedIn           |                                    | https://app.notion.com/p/436e8fa3352981cd9afdc5ea672cdb3a |
+| 14  | Ende März, Spoiler Di 30.03.     | Wenn das Elternhaus verkauft werden soll                                       | Blog               | Phänomene verstehen                | https://app.notion.com/p/436e8fa3352981ecadbfeda4401f6bb1 |
+| 15  | März/April                       | Wenn in der Familie über Pflege gestritten wird (Stadtteilzeitung)             | Druck              |                                    | https://app.notion.com/p/436e8fa3352981d584b8e515930076ce |
 
 Summe: 14 LinkedIn-Beiträge in 13 Wochen (acht eigenständige, sechs Spoiler), sechs Blogartikel mit GBP-Beitrag (bei Nr. 7 optional), ein Druckbeitrag.
 
