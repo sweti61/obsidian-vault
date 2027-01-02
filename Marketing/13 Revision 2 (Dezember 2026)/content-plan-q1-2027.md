@@ -17,10 +17,11 @@ Letztes Ergebnis der Dezember-Revision 2026. Alle 15 Vorhaben sind im RMCH als C
 
 · Blogartikel: ein CV mit drei Assets (Blog-Artikel, GBP-Beitrag, LinkedIn-Spoiler). Der Spoiler ist der LinkedIn-Beitrag zum Blog und kein eigenes Vorhaben.
 · LinkedIn-Bauplan (H3): Szene, eigene Entscheidung, Haltung, kein Angebot.
-· Taktung (H8): höchstens zwei LinkedIn-Beiträge pro Woche, mindestens zwei Tage Abstand; Angebotsschluss nur in etwa jedem dritten Beitrag (in Q1: Nr. 10 und Spoiler zu Nr. 5).
+· Taktung (H8): höchstens zwei LinkedIn-Beiträge pro Woche, mindestens zwei Tage Abstand; Angebotsschluss nur in etwa jedem dritten Beitrag (in Q1: Nr. 10 und Spoiler zu Nr. 7).
 · Publikum LinkedIn (H9): Fachleute. Privatthemen auf LinkedIn nur als Praxisreflexion in Ich-Stimme, nicht im Ratgeberton.
 · Verwaltungserfahrung als Biografie in Szenen (H6), Serie mit drei Teilen als Test.
-· Blog: zwei Artikel pro Monat; zwei Phänomen-Artikel als Test für H17 (Nr. 3 und 5, dazu Nr. 14), ein Fachartikel für Bing (Nr. 7).
+· Blog: zwei Artikel pro Monat; zwei Phänomen-Artikel als Test für H17 (Nr. 3 und 7, dazu Nr. 14), ein Fachartikel für Bing (Nr. 5).
+· Veröffentlichung Blog: zeitgesteuert über das Datum im Frontmatter und ein wöchentliches Deploy.
 · Konventionen: Sie-Form, Umlaute, keine Gedankenstriche, keine Emojis, keine Bullet Points auf LinkedIn, 1.300 bis 1.900 Zeichen, Dienstag 08:30 (zweiter Slot Donnerstag), DALL-E-Bilder mit Strichmännchen-Szenen, UTM an allen Links.
 
 ## Plan

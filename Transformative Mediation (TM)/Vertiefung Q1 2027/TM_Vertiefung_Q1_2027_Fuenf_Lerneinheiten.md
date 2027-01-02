@@ -1,8 +1,9 @@
 ---
 title: "TM vertiefen – fünf Lerneinheiten auf Grundlage der Ten Hallmarks"
 date: 2026-12-31
+updated: 2027-01-01
 zeitraum: "Q1 2027, flexibel"
-status: vorbereitet
+status: "deutsche Lernblätter vollständig vorbereitet"
 tags:
   - mediation
   - transformative-mediation
@@ -14,7 +15,25 @@ tags:
 
 Dieser Aufbau schließt an den abgeschlossenen vierwöchigen Lernweg an. Der Schwerpunkt liegt auf der Haltung hinter dem Handeln: Welche Vorstellung von Konflikt, Menschen und Unterstützung bestimmt meine Aufmerksamkeit und meine nächste Intervention?
 
-**Umfang:** fünf Einheiten zu jeweils etwa 90 Minuten, bei Bedarf in zwei Abschnitte geteilt. Insgesamt etwa 7½ Stunden; zusätzliche vollständige englische Lektüre ist darin nicht enthalten. Die ausgewählten Passagen werden auf Deutsch erschlossen. Ein wöchentlicher Rhythmus ist möglich, aber nicht erforderlich. Der Lernplan ist kein Ablaufplan für eine Mediation.
+**Umfang:** fünf Einheiten zu jeweils etwa 90 Minuten, bei Bedarf in zwei Abschnitte geteilt. Insgesamt etwa 7½ Stunden; die Grundlagen-Notiz kann zusätzlich vorab gelesen oder während der Einheiten herangezogen werden. Alle erforderlichen Lesepassagen stehen nun in deutscher Arbeitsübersetzung in den jeweiligen Lernblättern. Eine englische Begleitlektüre ist nicht erforderlich. Ein wöchentlicher Rhythmus ist möglich, aber nicht erforderlich. Der Lernplan ist kein Ablaufplan für eine Mediation.
+
+## Deutsche Arbeitsunterlagen
+
+Beginne mit [[TM_00_Grundlage_Zehn_Haltungsmerkmale]]. Danach bearbeitest du die fünf folgenden Lernblätter. Die Angaben zu Originalquellen weiter unten dienen der Nachprüfbarkeit und sind keine zusätzlichen englischen Leseaufträge.
+
+| Einheit | Vollständiges deutsches Lernblatt | Haltungsmerkmale |
+| --- | --- | --- |
+| 01 | [[TM_01_Auftrag_und_Entscheidungsverantwortung]] | 1 und 2 |
+| 02 | [[TM_02_Vertrauen_Bewertungen_und_Schutzimpulse]] | 3 und 4 |
+| 03 | [[TM_03_Emotionen_Unklarheit_und_Pausen]] | 5 und 6 |
+| 04 | [[TM_04_Mikrofokus_Vergangenheit_und_Mehrpersonengespraeche]] | 7 und 8 |
+| 05 | [[TM_05_Kleine_Veraenderungen_und_Praxisreflexion]] | 9 und 10, abschließend alle |
+
+Jedes Lernblatt enthält Quellenangaben, zusammenhängende übersetzte Schlüsselpassagen, davon getrennte Erläuterungen und Zusammenfassungen, Übungen, Ablauf und Lernjournal. Zusätzliche Übersetzungsdateien sind nicht nötig. Die englischen Originalpassagen müssen nicht nochmals eingefügt werden. Originaltitel bleiben zur eindeutigen Quellenzuordnung erhalten.
+
+Die Übersetzungen sind eigene Arbeitsübersetzungen aus den hochgeladenen PDFs, keine autorisierten deutschen Buchfassungen. Die Grundlagen-Notiz zu den zehn Haltungsmerkmalen ist eine deutsche didaktische Ausarbeitung auf Grundlage der Sekundärzusammenfassung und der Primärtexte; sie ist keine vollständige Übersetzung des nicht vorliegenden Hallmarks-Originalaufsatzes.
+
+**Verwendung dieser Übersicht:** Die folgenden Abschnitte bewahren Konzept und Begründung des Lernwegs. Für die tatsächliche Durchführung sind die ausführlichen Lernblätter und deren Zeitaufteilungen maßgeblich; die Übersicht muss nicht zusätzlich vollständig abgearbeitet werden.
 
 ## Quellen und ihre unterschiedlichen Funktionen
 
@@ -63,11 +82,13 @@ B unterscheidet Konfliktverständnisse, die Macht, Rechte, Bedürfnisse oder die
 
 Besonders prüfenswert: Bush/Folger leiten aus ihrem Modell auch Annahmen darüber ab, was Parteien suchen. Der Schluss „Sie wollen eigentlich Transformation, auch wenn sie eine Regelung verlangen“ darf daraus für das konkrete Gespräch nicht ungeprüft gezogen werden. Das Rollenangebot muss verständlich sein und zum Auftrag passen.
 
-**Lektüre:** B, PDF-S. 1–2 und 9–12; A, PDF-S. 18–21. Vertiefung optional: B, PDF-S. 3–8 zum relationalen Konfliktverständnis.
+**Arbeitslektüre:** [[TM_01_Auftrag_und_Entscheidungsverantwortung]]. Die dort enthaltenen deutschen Übersetzungen und Zusammenfassungen ersetzen den früheren englischen Leseauftrag.
+
+**Ursprünglicher Quellenbezug zur Nachprüfung:** B, PDF-S. 1–2 und 9–12; A, PDF-S. 18–21. Vertiefung optional: B, PDF-S. 3–8 zum relationalen Konfliktverständnis.
 
 ### Ablauf – 90 Minuten
 
-- 20 Minuten: Die genannten Passagen in deutscher Zusammenfassung erschließen; jeweils eine Aussage über Konflikt, Menschen und Rolle markieren.
+- 20 Minuten: Die deutschen Schlüsselpassagen aus Lernblatt 01 erschließen; jeweils eine Aussage über Konflikt, Menschen und Rolle markieren. Für die vollständige Durchführung gilt dessen ausführlicher Ablauf.
 - 15 Minuten: Eine kurze Eröffnung in eigener Sprache formulieren: Unterstützung, Zuständigkeit für Entscheidungen, mögliche Ergebnisse.
 - 35 Minuten: Rollenspiel zur folgenden Szene, anschließend Rollentausch oder zweite Variante.
 - 20 Minuten: Reflexion und Überarbeitung der Eröffnung.
@@ -100,7 +121,9 @@ A und B verbinden die zurückhaltende Rolle mit Vertrauen in die Fähigkeit der 
 
 Für deinen Lernbedarf ist der Übergang entscheidend: Aus einem Eindruck wie „Sie stehen gegen Beate“ kann eine eigene Gesprächsagenda entstehen. Ebenso kann „Beate sagt nur, was sie nicht will“ zu einer unbegründeten Diagnose mangelnder Klarheit werden.
 
-**Lektüre:** B, PDF-S. 6–12, besonders die Abschnitte über menschliche Fähigkeiten und die Rolle des Mediators; A, PDF-S. 27–30 über direktive Impulse.
+**Arbeitslektüre:** [[TM_02_Vertrauen_Bewertungen_und_Schutzimpulse]]. Die dort enthaltenen deutschen Übersetzungen und Zusammenfassungen ersetzen den früheren englischen Leseauftrag.
+
+**Ursprünglicher Quellenbezug zur Nachprüfung:** B, PDF-S. 6–12, besonders die Abschnitte über menschliche Fähigkeiten und die Rolle des Mediators; A, PDF-S. 27–30 über direktive Impulse.
 
 ### Ablauf – 90 Minuten
 
@@ -141,7 +164,9 @@ A beschreibt Reflexion als sprachnahe Wiederaufnahme auch scharfer oder emotiona
 
 Eine Pause ist keine sichere Anzeige von Nachdenken, Rückzug oder Ablehnung. Auch Zurückhaltung ist zu prüfen: Wird daraus ein schweigendes Warten auf die gewünschte Antwort?
 
-**Lektüre:** A, PDF-S. 23–26 und 28–29. Schwerpunkte: Reflection, Schweigen, nonverbale Signale und vorläufiges Formulieren.
+**Arbeitslektüre:** [[TM_03_Emotionen_Unklarheit_und_Pausen]]. Die dort enthaltenen deutschen Übersetzungen und Zusammenfassungen ersetzen den früheren englischen Leseauftrag.
+
+**Ursprünglicher Quellenbezug zur Nachprüfung:** A, PDF-S. 23–26 und 28–29. Schwerpunkte: Reflection, Schweigen, nonverbale Signale und vorläufiges Formulieren.
 
 ### Ablauf – 90 Minuten
 
@@ -180,7 +205,9 @@ Mikro-Fokus bedeutet Aufmerksamkeit für die aktuelle Interaktion. Er bedeutet n
 
 A behandelt zusammenfassendes Aufgreifen von Unterschieden, Wahlpunkten und nichtmateriellen Anliegen. Die Zusammenfassung wird nicht zum Vortrag und soll keine verdeckte Auswahl zugunsten lösungsfähiger Themen enthalten. Verdichten ist unvermeidlich; selektives Umdeuten ist etwas anderes.
 
-**Lektüre:** A, PDF-S. 21–25 und 27–29; B, PDF-S. 9–12. Optional C, PDF-S. 3–5 als Vergleich der Rollen- und Fragepraxis.
+**Arbeitslektüre:** [[TM_04_Mikrofokus_Vergangenheit_und_Mehrpersonengespraeche]]. Die dort enthaltenen deutschen Übersetzungen und Zusammenfassungen ersetzen den früheren englischen Leseauftrag.
+
+**Ursprünglicher Quellenbezug zur Nachprüfung:** A, PDF-S. 21–25 und 27–29; B, PDF-S. 9–12. Optional C, PDF-S. 3–5 als Vergleich der Rollen- und Fragepraxis.
 
 ### Ablauf – 90 Minuten
 
@@ -225,7 +252,9 @@ A und B beschreiben kleine Veränderungen der Selbstklarheit und der Responsivit
 
 Die Grundlagentexte verbinden ihre Praxis mit weitreichenden Annahmen über Menschen und gesellschaftliche Wirkungen. Im Lernen werden diese als Aussagen der Autoren kenntlich gemacht, nicht als Erfolgsgarantie für die eigene Sitzung übernommen. Eine veränderte Interaktion kann gemeinsam oder mit Abstand fortgesetzt werden.
 
-**Lektüre:** B, PDF-S. 10–14; A, PDF-S. 17–20 und 30–31. Vergleich C, PDF-S. 4–7.
+**Arbeitslektüre:** [[TM_05_Kleine_Veraenderungen_und_Praxisreflexion]]. Die dort enthaltenen deutschen Übersetzungen und Zusammenfassungen ersetzen den früheren englischen Leseauftrag.
+
+**Ursprünglicher Quellenbezug zur Nachprüfung:** B, PDF-S. 10–14; A, PDF-S. 17–20 und 30–31. Vergleich C, PDF-S. 4–7.
 
 ### Ablauf – 90 Minuten
 
@@ -287,6 +316,8 @@ Kein Mindestmaß an Interventionen und keine Mindestzahl von Shifts festlegen. B
 ## Praktische Durchführung im Chat oder zu zweit
 
 Für jede Einheit kann dieselbe Arbeitsweise verwendet werden: kurze deutsche Quellenklärung, eine Szene, zunächst nur deine nächste Reaktion, dann Rückmeldung und Fortsetzung. Keine vorab festgelegte Musterentwicklung der Parteien. Alternative Antworten werden am Anlass und Zweck diskutiert. Die hier angegebenen Szenen sind eigens erstellte Übungen, keine Transkripte aus Fall 2026-03.
+
+Alle sechs Begleitnotizen sind als deutsche Arbeitsunterlagen erstellt; sie müssen in Obsidian im selben Vault liegen, damit die internen Verweise aufgelöst werden.
 
 Der Plan kann unabhängig von einer Rückmeldung der Kontakte beginnen. Ein späterer fachlicher Austausch dient der Prüfung konkreter Praxisfragen. Die Wiedervorlage Ende Januar und die bereits festgehaltene Kontaktstrategie werden durch diesen Lernplan nicht verändert. Hösls Text wird weiterhin als Vergleich gelesen; daraus folgt keine Wiederaufnahme des zurückgestellten kostenpflichtigen Angebots.
 
